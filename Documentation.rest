@@ -1,0 +1,8 @@
+.. -*- mode: rst -*-
+*Add links to external documentation to this page*
+
+|ReadTheDocs|_ 
+
+.. |ReadTheDocs| image:: https://readthedocs.org/projects/ihewacollect/badge/?version=latest
+.. _ReadTheDocs: https://ihewacollect.readthedocs.io/en/latest/
+
