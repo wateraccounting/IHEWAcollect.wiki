@@ -1,1 +1,1 @@
-Anything unclear or inaccurate? Please let us know at XXXX
+Please report your issues in the [Issues section](https://github.com/wateraccounting/IHEWAcollect/issues)
