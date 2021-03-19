@@ -9,14 +9,21 @@
 
  [Usage](Usage)
 
-# FAQ	
+# FAQ
+[Frequently Asked Questions](FAQ)
 
 # Tutorials
+[Tutorials](Tutorials)
+[Videos](Videos)
 
 # Developers
+[Developers](Developers)
 
 # How to contribute?
+[How to contribute?](Contribute)
 
 # Road map
+[Road map](Roadmap)
 
 # Projects
+[Projects](Projects)
