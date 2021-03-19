@@ -1,6 +1,6 @@
-# What is IHEWACollect?
+# What is IHEWAcollect?
 
- [What is IHEWaCollect?](What-is-IHEWA-Collect%3F)
+ [What is IHEWAcollect?](What-is-IHEWA-Collect%3F)
 
 # Documentation
  [Documentation links](Documentation)
