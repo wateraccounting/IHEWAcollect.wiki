@@ -1,0 +1,25 @@
+.. -*- mode: rst -*-
+WELCOME TO THE IHEWACollect WIKI
+================================
+
+|CoverAlls|_ |Travis|_ |ReadTheDocs|_ |DockerHub|_ |PyPI|_ |Zenodo|_
+
+.. |CoverAlls| image:: https://coveralls.io/repos/github/wateraccounting/IHEWAcollect/badge.svg?branch=master
+.. _CoverAlls: https://coveralls.io/github/wateraccounting/IHEWAcollect?branch=master
+
+.. |Travis| image:: https://travis-ci.org/wateraccounting/IHEWAcollect.svg?branch=master
+.. _Travis: https://travis-ci.org/wateraccounting/IHEWAcollect
+
+.. |ReadTheDocs| image:: https://readthedocs.org/projects/ihewacollect/badge/?version=latest
+.. _ReadTheDocs: https://ihewacollect.readthedocs.io/en/latest/
+
+.. |DockerHub| image:: https://img.shields.io/docker/cloud/build/ihewa/ihewacollect
+.. _DockerHub: https://hub.docker.com/r/ihewa/ihewacollect
+
+.. |PyPI| image:: https://img.shields.io/pypi/v/IHEWAcollect
+.. _PyPI: https://pypi.org/project/IHEWAcollect/
+
+.. |Zenodo| image:: https://zenodo.org/badge/221895385.svg
+.. _Zenodo: https://zenodo.org/badge/latestdoi/221895385
+
+Choose a topic from the right panel
