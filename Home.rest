@@ -1,6 +1,6 @@
 .. -*- mode: rst -*-
-WELCOME TO THE IHEWACollect WIKI
-================================
+Welcome to the IHEWACollect Wiki!
+=================================
 
 |CoverAlls|_ |Travis|_ |ReadTheDocs|_ |DockerHub|_ |PyPI|_ |Zenodo|_
 
