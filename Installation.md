@@ -95,7 +95,7 @@ If you see the gdal version information, the installation is successful
 
 3. Validate gdal import. Open the cmd or Anaconda prompt and start python. Inside the python running environment import gdal.
 
-![import gdal](https://surfdrive.surf.nl/files/index.php/s/ARJrJscm7fUh7Fs)
+![import gdal](https://surfdrive.surf.nl/files/index.php/s/ajhzmWvmg4X0oxp/download?path=%2F&files=import_gdal.png)
 
 # IHEWAcollect package installation
 IHEWAcollect package is hosted on the Python Package Index (PyPI) repository and can be installed using **pip** packages manager
