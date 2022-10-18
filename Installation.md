@@ -20,7 +20,6 @@ To activate this environment, use the command:
 The following table lists most of the important packages required. The full list can be found from “requirements.txt” file in the package repository. To install these packages, open Anaconda prompt and activate the working environment (Python 3.7). Then, run the installation command provided in the ‘Installation command” column of the table.
 ![Download packages](https://surfdrive.surf.nl/files/index.php/s/jenzw1YE2TkJjai/download)
 
-`conda install --channel conda-forge requirements-dev.txt`
 
 ## Install GDAL and setting the GDAL path
 GDAL is used as the core engine to dealing with geospatial data. If you have not installed GDAL before or if you start from a clean installation of Anaconda, then GDAL should be installed before python can use it. Follow the following steps to install GDAL.
