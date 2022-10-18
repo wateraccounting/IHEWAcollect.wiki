@@ -10,7 +10,7 @@ After installing Anaconda3, a Python 3.7 environment must be created since the b
 
 In Anaconda prompt, type in the command:
 
-`conda create –name ihewa python=3.7`
+`conda create python=3.7 --name ihewa`
 
 To activate this environment, use the command:
 
